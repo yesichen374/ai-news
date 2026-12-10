@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AI 工程简报｜2026-12-10</title>
+<style>
+:root{color-scheme:light dark;--bg:#f3f5f8;--paper:#fff;--ink:#17253a;--muted:#52647b;--line:#dce3ec;--accent:#08675d;--soft:#e5f4ef}
+@media(prefers-color-scheme:dark){:root{--bg:#10151d;--paper:#19212c;--ink:#e8eef8;--muted:#a6b5c9;--line:#354357;--accent:#80d8c2;--soft:#203a36}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}main{max-width:800px;margin:auto;padding:28px 20px 48px}header{border-bottom:2px solid var(--accent);padding:12px 0 22px}h1{font-size:clamp(28px,5vw,40px);line-height:1.25;margin:8px 0}h2{font-size:20px;line-height:1.4;margin:7px 0 10px}.eyebrow,.meta,footer{color:var(--muted);font-size:13px}.eyebrow{letter-spacing:.12em;font-weight:700}.status{background:var(--soft);border-left:4px solid var(--accent);padding:12px 16px;margin:18px 0;border-radius:8px;color:var(--ink)}article{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:12px 0}p{margin:8px 0}.num{color:var(--accent);font-weight:700}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}.sources{font-size:13px;margin-top:12px}footer{padding-top:14px}@media(max-width:480px){main{padding:16px 12px 32px}article{padding:15px}h2{font-size:18px}}
+</style>
+</head>
+<body><main>
+<header><div class="eyebrow">ENGINEERING INTELLIGENCE · DAILY</div><h1>AI 工程简报</h1><p>2026年12月10日 · 北京时间 · 4项重大新增 · 约1分钟</p></header>
+<aside class="status"><strong>Pro 额度红线：未恢复。</strong> OpenAI 现行官方指南明确：Pro $100 / $200 / $500 的 Work 与 Codex 均无五小时用量限制，套餐总额度仍适用。<a href="https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex">官方用量说明</a></aside>
+<article><div class="meta"><span class="num">01</span> · 官方确认 · 编程 Agent</div><h2>Google AI Ultra 开放第三方编程 Agent 订阅额度</h2><p>Google 于北京时间今日06:30公布30天试点：个人 Ultra 用户可通过 OpenCode、OpenClaw、Amp 等七款指定工具使用 Gemini 4 Neon、Carbon、Hydrogen 和 Gemini 3.5 Flash-Lite，独立月额度不占原有产品限额，试点至2027年1月9日。</p><p><strong>工程行动：</strong>个人试用可走官方登录；商业代码应使用付费 API，避免复用 Antigravity 登录或非官方反代。</p><div class="sources"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">Google 官方</a> · <a href="https://ai-buzz.com/changes/">发布时间记录</a></div></article>
+<article><div class="meta"><span class="num">02</span> · 路透引述公司确认 · 算力交付</div><h2>Anthropic 关键算力园区建设暂停</h2><p>Nscale 表示美国西弗吉尼亚 Monarch 园区将分阶段停工，预计待融资落实后于2027年第一季度恢复；该项目是其与 Anthropic 大型算力协议的重要组成部分，复工仍存在不确定性。</p><p><strong>工程行动：</strong>核查预订算力的实际交付时间，保留跨云备选；不能据此推断现有 Claude API 已受影响。</p><div class="sources"><a href="https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/">Reuters · 北京时间09:23</a></div></article>
+<article><div class="meta"><span class="num">03</span> · 官方确认 · 金融 AI 治理</div><h2>印度央行发布金融行业 AI 责任采用指南</h2><p>新指南覆盖 AI 生命周期、第三方供应商、客户保护和监督；要求重视 Agent 自主权限、人工干预和停用能力，目前为原则性自愿指引，并非新增强制法规。</p><p><strong>工程行动：</strong>面向金融客户的 Agent 应设计最小权限、审批、审计与紧急停止机制。</p><div class="sources"><a href="https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170">印度央行公告</a> · <a href="https://www.reuters.com/technology/indian-central-bank-issues-guidelines-financial-sector-ai-adoption-2026-12-10/">Reuters</a></div></article>
+<article><div class="meta"><span class="num">04</span> · 官方确认 · AI 安全</div><h2>ChatGPT 推出分级暴力风险干预</h2><p>OpenAI 与在线安全机构 Moonshot 合作，逐步推出风险提示、结束有关高风险会话及临时暂停账户24小时等机制；普通新闻或安全讨论并非自动触发理由。</p><p><strong>工程行动：</strong>面向公众的 AI 服务应建立分级风险处置、人工复核与误判监测，而非仅依赖模型拒答。</p><div class="sources"><a href="https://openai.com/index/violence-interventions-in-chatgpt/">OpenAI 官方</a> · <a href="https://aitechnews.digital/story/openai-and-moonshot-partner-to-introduce-earlier-interventions-to-help-prevent-550e879ddd76/">发布时间记录（北京时间02:00）</a></div></article>
+<footer>口径：北京时间12月10日截至22:23；跨日公告按首次披露时间计入。Nscale 原始公司公告未取得，采用路透直接引述；Claude 异步工具与 Midjourney V9 的首次披露时刻未核实，不计入本期。性能与政策以原始来源为准。</footer>
+</main></body></html>
