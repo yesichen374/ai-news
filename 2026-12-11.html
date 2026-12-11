@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AI 工程简报｜2026-12-11</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f6f8;--card:#fff;--ink:#182333;--muted:#526377;--line:#dce3eb;--accent:#12695c}
+@media(prefers-color-scheme:dark){:root{--bg:#111821;--card:#1b2531;--ink:#e8edf4;--muted:#b0bdcd;--line:#354351;--accent:#83d9c4}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"Microsoft YaHei",sans-serif}main{max-width:820px;margin:auto;padding:28px 18px 40px}header{border-bottom:2px solid var(--ink);padding-bottom:16px}h1{font-size:clamp(27px,5vw,40px);line-height:1.2;margin:8px 0}h2{font-size:20px;line-height:1.45;margin:8px 0}p{margin:8px 0}.meta,footer,.sources{font-size:13px;color:var(--muted)}.status,article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:14px}.status{border-left:4px solid var(--accent)}.tag{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.02em}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}footer{margin-top:20px}@media(max-width:480px){main{padding:18px 12px 28px}article,.status{padding:13px 15px}h2{font-size:18px}}@media print{body{background:white;color:black}article,.status{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header><div class="meta">GLOBAL AI / ENGINEERING BRIEF</div><h1>AI 工程简报</h1><div class="meta">2026-12-11 · 北京时间 · 4 件重大新增 · 约 1 分钟</div><p>算力供应模式变化、前沿安全评估、主动式 Agent 与语音 API。</p></header>
+<section class="status"><div class="tag">PRO 额度红线 · 官方确认未恢复</div><p>Pro $100 / $200 / $500：Work 与 Codex 仍无五小时限额；套餐总额度仍适用。</p><div class="sources"><a href="https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex">OpenAI 官方用量指南</a></div></section>
+<article><div class="tag">01 / 算力供应 · 企业负责人正式陈述</div><h2>NVIDIA 拟改变区域云服务商的 Vera Rubin 供应模式</h2><p>黄仁勋在美国国会听证会的准备讲稿中宣布，NVIDIA 拟保留区域云服务商所获整机的所有权，核验设备位置及最终用户，并要求取得必要的出口许可；Vera Rubin 即日起计划仅通过该框架向这类供应商提供。<strong>工程行动：</strong>跨境 GPU 云采购需核查最终用户资格、许可证、合同和备用供应，不应将该政策泛化为所有 NVIDIA GPU 禁售。</p><div class="sources">北京时间 12 月 11 日凌晨披露。<a href="https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing">The Verge（完整准备讲稿，05:28）</a> · <a href="https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632">国会听证会记录（03:00）</a></div></article>
+<article><div class="tag">02 / 前沿安全 · 官方报告</div><h2>Anthropic 将自动化 AI 研发灾难风险上调为“不确定”</h2><p>内部 Model 7 的能力提升使 Anthropic 不再能确信自动化 AI 研发风险处于低水平；部分模型已能独立完成可用于生产的研发改进，但尚未实现完全自动化研发。<strong>工程行动：</strong>高权限研发 Agent 应限制生产凭据、设置审批及独立评估，不把内部模型能力视为已经公开可用。</p><div class="sources">官方社交公告北京时间 08:35。<a href="https://www.anthropic.com/news/risk-report-updates">Anthropic 原始报告</a> · <a href="https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/">Reuters</a></div></article>
+<article><div class="tag">03 / Agent · 官方正式开放</div><h2>Claude Duet 结束研究预览，取消候补名单</h2><p>主动式工作 Agent Claude Duet 向支持地区的 Pro、Max、Ultra、Team 用户开放，可检查邮件和日历并主动处理任务；欧洲经济区、英国和瑞士暂不支持。<strong>工程行动：</strong>评估主动式 Agent 的授权边界、外发审批及定时任务行为，再接入客户数据。</p><div class="sources">官方社交公告北京时间 02:17。<a href="https://claude.com/changelog/claude-duet-out-of-research-preview">Claude 官方更新</a></div></article>
+<article><div class="tag">04 / 语音 API · 官方正式可用</div><h2>Google 发布两款 Gemini 专用语音转录模型</h2><p>Gemini Transcribe Live 1 支持 88 种语言实时转录，Gemini Transcribe 1 支持最长八小时录音；两款均已开放 Gemini API 和 AI Studio，并支持最多 1,000 个自定义术语。<strong>工程行动：</strong>对客服、语音 Agent 和长录音业务实测噪声环境准确率、延迟及成本。</p><div class="sources">Google CEO 社交公告北京时间 01:25。<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google 原始公告</a> · <a href="https://deepmind.google/models/model-cards/gemini-transcribe-1/">模型卡</a></div></article>
+<footer>筛选口径：北京时间 12 月 11 日截至晚间；美国当地 12 月 10 日跨日披露计入本期。<a href="https://www.advanceintelligence.ai/2026-12-10">社交公告时间索引</a>（用于跨日核对，非独立性能验证）。不收录 DeepSeek IPO、股价及未确认的 GPT-6.3 传闻。</footer>
+</main></body></html>
