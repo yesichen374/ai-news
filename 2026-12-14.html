@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 工程简报｜2026-12-14</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f6f9;--paper:#fff;--ink:#18263a;--muted:#52647a;--line:#dce3eb;--accent:#086b65}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}main{max-width:800px;margin:auto;padding:32px 24px}header{border-top:5px solid var(--accent);padding:20px 0 12px}h1{font-size:clamp(28px,5vw,40px);line-height:1.2;margin:8px 0}h2{font-size:21px;line-height:1.4;margin:8px 0}p{margin:8px 0}article,aside{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px;margin:14px 0}.meta,footer{color:var(--muted);font-size:13px}.tag{font-size:13px;color:var(--accent);font-weight:700}a{color:var(--accent);overflow-wrap:anywhere}strong{font-weight:700}footer{padding:12px 0}code{font-size:.9em}@media(max-width:480px){main{padding:18px 14px}article,aside{padding:16px}}@media(prefers-color-scheme:dark){:root{--bg:#111820;--paper:#19232e;--ink:#e6edf5;--muted:#a9bacb;--line:#354454;--accent:#76d5c7}}@media print{main{padding:0}article,aside{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header><div class="meta">ENGINEERING BRIEF · 北京时间 2026年12月14日 · 约1分钟</div><h1>AI 工程简报</h1><p>今日三件：开源编程模型跃升、云基础设施故障、跨境算力新供给。</p></header>
+<article><div class="tag">01 / 模型与 API · 官方确认</div><h2>DeepSeek V4.1 Flash 1214 正式上线</h2><p>新版已覆盖网页、App 和 API，MIT 权重同步公开；官方 Terminal-Bench 4.1 从 39.2 提升至 61.1（Claude Code 测试框架），API 价格和 <code>deepseek-flash</code> 调用方式不变。模型由 NVIDIA 与昇腾 950DT 算力共同参与训练，并增强长任务与电脑操作能力。<strong>工程行动：</strong>以真实代码库复测任务成功率、耗时及工具权限；现有 API 调用可能无需改代码便切换到新版。</p><p class="meta">来源：<a href="https://api-docs.deepseek.com/updates/">DeepSeek 官方更新日志（12月14日）</a> · <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">官方模型卡与权重</a></p></article>
+<article><div class="tag">02 / 云基础设施 · 微软官方事故记录</div><h2>Azure 多区域存储故障，波及下游服务</h2><p>北京时间今日约 01:20 至 12:30，部分 Azure Storage 集群发生故障，影响存储请求、虚拟机及数据库等依赖服务；微软已宣布总体缓解，初步调查指向宿主机代理内存损坏，尚无网络攻击证据。<strong>工程行动：</strong>检查 AI 应用的存储、数据库与任务队列依赖，验证重试、幂等、跨区域恢复和客户告警，不将本次故障等同于所有 Azure AI API 全面停摆。</p><p class="meta">来源：<a href="https://azure.status.microsoft/en-us/status/history">Microsoft Azure 官方事故历史（YG6T-SK8）</a></p></article>
+<article><div class="tag">03 / 全球算力 · 路透社引述企业声明</div><h2>阿曼拟建设 150 MW Vera Rubin AI 数据中心</h2><p>Omantel 宣布牵头建设面向训练与推理的 150 MW 算力园区，首期 50 MW 计划于 2028 年上半年投运，拟采用 NVIDIA Vera Rubin，仍需美国出口许可。<strong>工程行动：</strong>关注中东面向亚洲及非洲的新算力供应，但在签订交付承诺前核实许可、实际投运与服务等级；本项目不是现货算力。</p><p class="meta">来源：<a href="https://www.reuters.com/business/energy/omantel-led-consortium-build-15-billion-ai-data-center-designed-nvidia-chips-2026-12-14/">Reuters（12月14日）</a> · <a href="https://www.zawya.com/en/projects/industry/omantel-led-consortium-plans-1.5bln-ai-data-centre-in-salalah-2941744">ZAWYA 企业声明转述</a></p></article>
+<aside><div class="tag">固定监测 / Pro 额度红线</div><p><strong>5小时限额未恢复。</strong> OpenAI 官方现行指南明确：Pro $100 / $200 / $500 在 Work 和 Codex 均无五小时限额，套餐总额度仍适用。</p><p class="meta"><a href="https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex">OpenAI 官方用量指南</a></p></aside>
+<footer>仅收录北京时间今日新增或实质披露。模型成绩为厂商测试，非独立复测；Omantel 原始声明未取得，采用媒体直接引述。排除12月10日已披露的 AI Hulud 及 H3C 采购担保文件，避免将今日转载误作新事件。</footer>
+</main></body></html>
